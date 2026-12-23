@@ -1,0 +1,13 @@
+Mask,Method,Class kept ↑,MAE (hidden) ↓,"PSNR (hidden, dB) ↑",SSIM ↑,Time (s / image)
+center,Original image (reference),0.9219,,,,
+center,Telea (classical),0.8945,0.1831,12.4494,0.6854,0.0003
+center,DCGAN latent search,0.8555,0.1243,14.9691,0.7798,0.3765
+center,Diffusion RePaint,0.9062,0.112,15.9876,0.8135,0.1919
+right half,Original image (reference),0.9219,,,,
+right half,Telea (classical),0.625,0.2886,9.2392,0.5857,0.0002
+right half,DCGAN latent search,0.8281,0.1213,13.3067,0.7191,0.3759
+right half,Diffusion RePaint,0.8281,0.1035,14.9197,0.7684,0.1913
+random blocks,Original image (reference),0.9219,,,,
+random blocks,Telea (classical),0.8789,0.1492,13.4715,0.7435,0.0003
+random blocks,DCGAN latent search,0.8945,0.1013,16.0176,0.8267,0.3761
+random blocks,Diffusion RePaint,0.9023,0.084,17.8391,0.8674,0.1919
